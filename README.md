@@ -8,8 +8,8 @@ The repository serves as a centralized resource for the original sources. The da
 
 | Dataset | Description | Original Source |
 |---|---|---|
-| SumPubMed | Biomedical single-document summarization | [Original Repository](https://github.com/vgupta123/sumpubmed) |
-| BioMedTLDR | Biomedical extreme summarization | [Hugging Face](https://huggingface.co/datasets/Keylab/BiomedTLDR) |
+| SumPubMed | Biomedical single-document summarization | [SUMPUBMED: Summarization Dataset of PubMed Scientific Article](https://github.com/vgupta123/sumpubmed) |
+| BioMedTLDR | Biomedical extreme summarization | [Keylab/BiomedTLDR](https://huggingface.co/datasets/Keylab/BiomedTLDR) |
 | MS² | Multi-document summarization of medical studies | [MSLR Shared Task](https://github.com/mmrech/mslr-shared-task2) |
 | MSLR-Cochrane | Cochrane-based medical literature review summarization | [MSLR Shared Task](https://github.com/mmrech/mslr-shared-task2) |
 
