@@ -8,10 +8,10 @@ The repository serves as a centralized resource for the original sources. The da
 
 | Dataset | Description | Original Source |
 |---|---|---|
-| SumPubMed | Biomedical single-document summarization | [Original Repository]([https://github.com/allenai/sumpubmed](https://github.com/vgupta123/sumpubmed)) |
-| BioMedTLDR | Biomedical extreme summarization | [Hugging Face]([https://huggingface.co/datasets](https://huggingface.co/datasets/Keylab/BiomedTLDR)) |
-| MS² | Multi-document summarization of medical studies | [MSLR Shared Task]([https://github.com/allenai/mslr-shared-task](https://github.com/mmrech/mslr-shared-task2)) |
-| MSLR-Cochrane | Cochrane-based medical literature review summarization | [MSLR Shared Task]([https://github.com/allenai/mslr-shared-task](https://github.com/mmrech/mslr-shared-task2)) |
+| SumPubMed | Biomedical single-document summarization | [Original Repository](https://github.com/vgupta123/sumpubmed) |
+| BioMedTLDR | Biomedical extreme summarization | [Hugging Face](https://huggingface.co/datasets/Keylab/BiomedTLDR) |
+| MS² | Multi-document summarization of medical studies | [MSLR Shared Task](https://github.com/mmrech/mslr-shared-task2) |
+| MSLR-Cochrane | Cochrane-based medical literature review summarization | [MSLR Shared Task](https://github.com/mmrech/mslr-shared-task2) |
 
 ## Usage and Licensing
 
